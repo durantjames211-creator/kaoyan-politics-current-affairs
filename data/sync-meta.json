@@ -1,12 +1,12 @@
 {
-  "lastSyncAt": "2026-12-10T02:28:44.668Z",
-  "lastVerifiedAt": "2026-12-10T02:28:44.668Z",
+  "lastSyncAt": "2026-12-11T05:22:46.034Z",
+  "lastVerifiedAt": "2026-12-11T05:22:46.034Z",
   "lastStatus": "ok",
-  "lastMessage": "近24小时核验完成：拉取有效 136 条，新增 131，修订 0，跳过过期约 84",
-  "lastFetched": 136,
-  "lastAdded": 131,
+  "lastMessage": "近24小时核验完成：拉取有效 140 条，新增 138，修订 0，跳过过期约 80",
+  "lastFetched": 140,
+  "lastAdded": 138,
   "lastUpdated": 0,
-  "lastSkippedOld": 84,
+  "lastSkippedOld": 80,
   "feeds": [
     {
       "url": "https://www.people.com.cn/rss/politics.xml",
@@ -21,7 +21,7 @@
     {
       "url": "https://www.chinanews.com.cn/rss/importnews.xml",
       "ok": true,
-      "message": "近24h 26 条（跳过过期 4）"
+      "message": "近24h 30 条（跳过过期 0）"
     },
     {
       "url": "https://feedx.net/rss/people.xml",
