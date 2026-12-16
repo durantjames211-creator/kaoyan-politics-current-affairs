@@ -1,10 +1,10 @@
 {
-  "lastSyncAt": "2026-12-16T05:37:20.300Z",
-  "lastVerifiedAt": "2026-12-16T05:37:20.300Z",
+  "lastSyncAt": "2026-12-16T20:49:31.088Z",
+  "lastVerifiedAt": "2026-12-16T20:49:31.088Z",
   "lastStatus": "ok",
-  "lastMessage": "近24小时核验完成：拉取有效 140 条，新增 136，修订 0，跳过过期约 80",
+  "lastMessage": "近24小时核验完成：拉取有效 140 条，新增 36，修订 0，跳过过期约 80",
   "lastFetched": 140,
-  "lastAdded": 136,
+  "lastAdded": 36,
   "lastUpdated": 0,
   "lastSkippedOld": 80,
   "feeds": [
